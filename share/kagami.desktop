@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kagami
+Comment=Search, stream and download anime with BitTorrent
+Exec=kagami %f
+Icon=kagami
+Terminal=false
+Categories=AudioVideo;Video;
+StartupWMClass=kagami

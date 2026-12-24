@@ -1,0 +1,7 @@
+/build/
+*.pkg.tar.zst
+*.tar.gz
+*.db
+*.sqlite
+*.fastresume
+.DS_Store

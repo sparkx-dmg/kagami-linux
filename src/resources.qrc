@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="AnimePosterCard.qml">AnimePosterCard.qml</file>
+        <file alias="AppIcon.qml">AppIcon.qml</file>
+        <file alias="DetailsPage.qml">DetailsPage.qml</file>
+        <file alias="DownloadsPage.qml">DownloadsPage.qml</file>
+        <file alias="GlassSurface.qml">GlassSurface.qml</file>
+        <file alias="HeroSpotlight.qml">HeroSpotlight.qml</file>
+        <file alias="HomePage.qml">HomePage.qml</file>
+        <file alias="LibraryPage.qml">LibraryPage.qml</file>
+        <file alias="MiniPlayer.qml">MiniPlayer.qml</file>
+        <file alias="NavRail.qml">NavRail.qml</file>
+        <file alias="PlayerPage.qml">PlayerPage.qml</file>
+        <file alias="ReleaseSheet.qml">ReleaseSheet.qml</file>
+        <file alias="RoundedImage.qml">RoundedImage.qml</file>
+        <file alias="SearchPage.qml">SearchPage.qml</file>
+        <file alias="SettingsPage.qml">SettingsPage.qml</file>
+        <file alias="shaders/liquidglass.vert">shaders/liquidglass.vert</file>
+        <file alias="shaders/liquidglass.frag">shaders/liquidglass.frag</file>
+        <file alias="kagami.svg">../share/kagami.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+    </qresource>
+</RCC>
