@@ -8,6 +8,24 @@
   A native Linux desktop app for anime discovery, library tracking, BitTorrent downloading, and embedded streaming.
 </p>
 
+<p align="center">
+  <img src="screenshots/home-bento-graphite.png" alt="Kagami Desktop Bento Home (Graphite)" width="100%" />
+</p>
+
+## Screenshots
+
+| Desktop Bento (Graphite) | Desktop Bento (Porcelain) |
+| --- | --- |
+| ![Home Bento Graphite](screenshots/home-bento-graphite.png) | ![Home Bento Porcelain](screenshots/home-bento-porcelain.png) |
+
+| Liquid Glass (Graphite, OpenGL) | Liquid Glass (Porcelain, OpenGL) |
+| --- | --- |
+| ![Liquid Glass Graphite](screenshots/liquid-glass-graphite.png) | ![Liquid Glass Porcelain](screenshots/liquid-glass-porcelain.png) |
+
+| Search & Genres (OpenGL) | Settings & Glass Opacity (OpenGL) |
+| --- | --- |
+| ![Search Graphite](screenshots/search-graphite.png) | ![Settings Graphite](screenshots/settings-graphite.png) |
+
 ---
 
 ## 1. Tech
